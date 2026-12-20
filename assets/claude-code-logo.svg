@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Claude Code Logo">
-  <rect width="120" height="120" rx="24" fill="#18181b" stroke="#D97706" stroke-width="3"/>
-  <path d="M34 42 L56 60 L34 78" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <line x1="62" y1="78" x2="88" y2="78" stroke="#FBBF24" stroke-width="8" stroke-linecap="round"/>
-  <circle cx="88" cy="36" r="6" fill="#F59E0B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" width="120" height="90" shape-rendering="crispEdges" role="img" aria-label="Claude Code Mascot Logo">
+  <!-- Body -->
+  <rect x="20" y="10" width="80" height="50" fill="#CE7A58"/>
+  <!-- Left and right arms -->
+  <rect x="5" y="35" width="15" height="15" fill="#CE7A58"/>
+  <rect x="100" y="35" width="15" height="15" fill="#CE7A58"/>
+  <!-- Four legs -->
+  <rect x="27" y="60" width="7" height="15" fill="#CE7A58"/>
+  <rect x="40" y="60" width="7" height="15" fill="#CE7A58"/>
+  <rect x="73" y="60" width="7" height="15" fill="#CE7A58"/>
+  <rect x="86" y="60" width="7" height="15" fill="#CE7A58"/>
+  <!-- Eyes -->
+  <rect x="32" y="22" width="8" height="14" fill="#000000"/>
+  <rect x="80" y="22" width="8" height="14" fill="#000000"/>
 </svg>
