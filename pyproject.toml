@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glynne-claude-free"
+version = "0.1.0"
+description = "Dual AI API Gateway (/v1/messages + /v1/chat/completions) with quota-aware fallback across Groq, Gemini, NVIDIA NIM, and OpenRouter free tiers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "GLYNNE S.A.S. (AXGLYNNE)", email = "contact@axglynne.com" },
+]
+keywords = ["ai", "gateway", "router", "claude-code", "anthropic", "openai", "groq", "gemini", "nvidia", "openrouter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "httpx>=0.27.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.1",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+]
+
+[project.scripts]
+glynne-claude-free = "glynne_gateway.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["glynne_gateway*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

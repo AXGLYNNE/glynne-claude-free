@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Claude Code Logo">
+  <rect width="120" height="120" rx="24" fill="#18181b" stroke="#D97706" stroke-width="3"/>
+  <path d="M34 42 L56 60 L34 78" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="62" y1="78" x2="88" y2="78" stroke="#FBBF24" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="88" cy="36" r="6" fill="#F59E0B"/>
+</svg>
