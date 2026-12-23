@@ -28,6 +28,14 @@
   <img src="https://img.shields.io/badge/Zero%20MITM-100%25%20Safe-10b981.svg" alt="Zero MITM" />
 </p>
 
+<p align="center">
+  <img src="./assets/interface-preview.jpg" alt="glynne-claude-free terminal interface" width="760" />
+</p>
+
+<p align="center">
+  <strong>30-Second Quickstart:</strong> <code>pipx install glynne-claude-free &amp;&amp; glynne-claude-free</code> &nbsp;·&nbsp; Si te ahorra la suscripción, <strong>⭐ Dale estrella al repo!</strong>
+</p>
+
 ---
 
 ## ¿Por qué `glynne-claude-free`?
